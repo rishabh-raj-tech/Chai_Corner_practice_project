@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #fffdf9;
+    color: #2c1e16;
+    line-height: 1.5;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background-color: #3b2a20;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    color: rgb(238, 161, 8);
+    font-size: 30px;
+    font-weight: bold;
+    margin-right: 20px;
+    vertical-align: middle;
+}
+
+.nav-links a {
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 2px outset rgb(241, 159, 8);
+    padding: 6px 14px;
+    margin: 4px;
+    border-radius: 25px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.nav-links a:hover {
+    background-color: rgb(241, 159, 8);
+    color: #3b2a20;
+}
+
+/* ================= HERO ================= */
+.hero {
+    background-color: rgb(163, 89, 9);
+    padding: 70px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero-small {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.hero-title {
+    text-transform: uppercase;
+    font-size: 64px;
+    margin: 8px 0;
+}
+
+.hero-text {
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.btn {
+    border: 2px outset white;
+    background-color: rgba(0, 0, 0, 0.45);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    padding: 10px 24px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #3b2a20;
+}
+
+/* ================= SECTIONS & HEADINGS ================= */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section-title {
+    text-align: center;
+    display: block;
+    border-bottom: 3px solid rgb(163, 89, 9);
+    padding: 10px 10px 8px;
+    font-size: 36px;
+    margin: 0 auto 30px auto;
+    max-width: 380px;
+    color: #3b2a20;
+}
+
+#about {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+.about-text {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: #4a3528;
+}
+
+/* ================= MENU & CONTACT CONTAINER ================= */
+.section-light {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: bisque;
+    max-width: 1100px;
+    margin: 20px auto;
+    border-radius: 40px;
+    border: 4px dotted rgb(174, 121, 15);
+}
+
+/* ================= MENU CARDS ================= */
+.card {
+    display: inline-block;
+    vertical-align: top;
+    background-color: white;
+    padding: 25px 20px;
+    margin: 15px;
+    width: 290px;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.card-icon {
+    display: block;
+    border: 2px dotted rgb(174, 121, 15);
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    line-height: 76px;
+    margin: 0 auto 15px auto;
+    font-size: 42px;
+    background-color: bisque;
+}
+
+.card-title {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #3b2a20;
+}
+
+.card-text {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.price {
+    display: inline-block;
+    background-color: rgb(163, 89, 9);
+    color: white;
+    font-weight: bold;
+    padding: 5px 15px;
+    border-radius: 15px;
+    font-size: 15px;
+}
+
+.sold-out {
+    display: none; 
+}
+
+/* ================= OFFER BANNER ================= */
+.offer {
+    background-color: #fff3cd;
+    border-top: 2px dashed rgb(174, 121, 15);
+    border-bottom: 2px dashed rgb(174, 121, 15);
+    padding: 12px 0;
+    margin-top: 40px;
+    font-size: 16px;
+    color: #3b2a20;
+}
+
+/* ================= REVIEWS ("WHAT PEOPLE SAY") ================= */
+#reviews {
+    margin: 30px auto;
+}
+
+.reviews-box {
+    text-align: left;
+    padding: 20px 25px;
+    background-color: antiquewhite;
+    border: 2px solid rgb(224, 185, 135);
+    max-width: 700px;
+    height: 280px;
+    border-radius: 30px;
+    margin: 0 auto;
+    overflow-y: scroll;
+}
+
+.review {
+    background-color: white;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 18px;
+    border-left: 5px solid rgb(163, 89, 9);
+    font-size: 16px;
+    color: #333;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.review:last-child {
+    margin-bottom: 0;
+}
+
+.reviewer {
+    display: block;
+    margin-top: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    color: rgb(163, 89, 9);
+}
+
+/* ================= CONTACT ("VISIT US") ================= */
+.info-box {
+    display: inline-block;
+    vertical-align: top;
+    background-color: white;
+    width: 280px;
+    min-height: 150px;
+    padding: 25px 20px;
+    margin: 15px;
+    border-radius: 25px;
+    border: 2px solid rgb(224, 185, 135);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.info-title {
+    font-size: 20px;
+    color: rgb(163, 89, 9);
+    margin-bottom: 12px;
+    border-bottom: 1px dashed #ddd;
+    padding-bottom: 8px;
+}
+
+.info-box p {
+    font-size: 15px;
+    color: #3b2a20;
+}
+
+.closed {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.secret {
+    visibility: hidden;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background-color: #3b2a20;
+    color: bisque;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 14px;
+}
